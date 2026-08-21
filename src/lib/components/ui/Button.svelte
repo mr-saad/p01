@@ -5,15 +5,18 @@
   import type { HTMLAnchorAttributes, HTMLButtonAttributes } from "svelte/elements"
 
   export const btnVariants = cva(
-    "px-3 cursor-pointer py-2 rounded-xl inline-flex items-center transition ease focus-visible:ring-accent focus-visible:outline-none focus-visible:ring-1",
+    "px-2 cursor-pointer py-1 rounded-md inline-flex items-center transition ease focus-visible:ring-accent ring-offset-1 focus-visible:outline-none focus-visible:ring-1",
     {
       variants: {
         variant: {
           primary: "bg-white text-bg hover:bg-white/90 focus-visible:bg-white/90",
           secondary:
-            "bg-bg-secondary text-white hover:bg-bg-secondary/90 focus-visible:bg-bg-secondary/90",
+            "bg-bg-secondary text-white hover:bg-bg-secondary/80 focus-visible:bg-bg-secondary/80",
           ghost: "hover:bg-bg-secondary focus-visible:bg-bg-secondary text-white"
         }
+      },
+      defaultVariants: {
+        variant: "primary"
       }
     }
   )

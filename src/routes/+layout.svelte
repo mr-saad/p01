@@ -14,12 +14,12 @@
 <div
   class={cn(
     "master grid min-h-dvh grid-rows-[auto_1fr_auto] bg-bg transition-all",
-    appState.sidebarOpen ? "grid-cols-[11rem_1fr]" : "grid-cols-[1rem_1fr]"
+    appState.sidebarOpen ? "grid-cols-[11rem_1fr]" : "grid-cols-[1.2rem_1fr]"
   )}
 >
   <Header />
   <Sidebar />
-  <main class="content rounded-l-xl bg-bg-secondary p-5 transition-all [grid-area:content]">
+  <main class="content min-w-0 rounded-l-xl bg-bg-secondary p-5 transition-all [grid-area:content]">
     {@render children()}
   </main>
   <Footer />
