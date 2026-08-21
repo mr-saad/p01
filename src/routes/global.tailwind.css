@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+:root {
+	--accent: #94A3B8;
+	--bg: #11161D;
+	--bg-secondary: #1C2531;
+}
+
+@theme inline {
+	--color-accent: var(--accent);
+	--color-bg: var(--bg);
+	--color-bg-secondary: var(--bg-secondary);
+}
+
+html {
+	@apply scheme-dark;
+}
+
+.master {
+	grid-template-areas:
+		"navbar navbar"
+		"sidebar content"
+		"sidebar footer";
+}
+
+.content {
+	box-shadow: inset 0 0 1rem rgba(0, 0, 0, 0.05);
+}
